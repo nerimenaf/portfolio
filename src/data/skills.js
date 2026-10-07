@@ -1,0 +1,1 @@
+export const skills={Frontend:["React","JavaScript","HTML","CSS","Tailwind"],Backend:["Node.js","Express","Python","FastAPI"],Database:["MySQL","MongoDB"],"AI / ML":["Python","NLP","Computer Vision","Machine Learning"],Tools:["Git","GitHub","Docker","Vercel"]};
